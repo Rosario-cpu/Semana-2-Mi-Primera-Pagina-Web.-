@@ -1,171 +1,56 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Desarrollo Web - Semana 2</title>
+    <title>Mi primera página web</title>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #dce8ff, #f4e2ff, #d8f7ed);
-            padding: 35px 15px;
-            color: #45536b;
+            background-color: #eef2ff;
+            color: #334155;
+            text-align: center;
+            padding: 40px 20px;
         }
 
         .contenedor {
-            max-width: 900px;
+            max-width: 800px;
             margin: auto;
-            background: white;
-            border-radius: 22px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(80, 90, 140, 0.18);
-        }
-
-        header {
-            background: linear-gradient(120deg, #718de0, #a98add, #70c9bd);
-            color: white;
-            text-align: center;
-            padding: 55px 25px;
-        }
-
-        .etiqueta {
-            display: inline-block;
-            background: rgba(255,255,255,0.25);
-            padding: 10px 20px;
-            border-radius: 30px;
-            margin-bottom: 20px;
-            font-size: 14px;
+            background-color: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
         }
 
         h1 {
-            font-size: 45px;
-            margin-bottom: 15px;
-        }
-
-        header h2 {
-            font-size: 19px;
-            font-weight: normal;
-            line-height: 1.6;
-        }
-
-        main {
-            padding: 35px;
-        }
-
-        .seccion {
+            background-color: #5267c9;
+            color: white;
             padding: 25px;
-            border-radius: 16px;
-            margin-bottom: 23px;
-            background: #f1f4ff;
-            border-left: 6px solid #8796e5;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #168b7d;
+            margin-top: 30px;
         }
 
         h3 {
-            color: #6e69b5;
-            font-size: 22px;
-            margin-bottom: 15px;
+            color: #5267c9;
+            background-color: #e8edff;
+            padding: 18px;
+            border-radius: 8px;
         }
 
         p {
-            color: #5d6a80;
-            font-size: 16px;
-            line-height: 1.8;
-        }
-
-        .datos {
-            background: #eafaf5;
-            border-left-color: #71c5ae;
-        }
-
-        .datos h3 {
-            color: #398f7b;
-        }
-
-        .aprendizajes {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
-            margin: 25px 0;
-        }
-
-        .tarjeta {
-            padding: 22px 15px;
-            text-align: center;
-            border-radius: 15px;
-            transition: 0.3s;
-        }
-
-        .tarjeta:hover {
-            transform: translateY(-5px);
-        }
-
-        .tarjeta:nth-child(1) {
-            background: #f0edff;
-        }
-
-        .tarjeta:nth-child(2) {
-            background: #fff0f5;
-        }
-
-        .tarjeta:nth-child(3) {
-            background: #e8f9f2;
-        }
-
-        .icono {
-            font-size: 35px;
-            margin-bottom: 12px;
-        }
-
-        .tarjeta h4 {
-            color: #6d67ad;
-            margin-bottom: 10px;
-            font-size: 18px;
-        }
-
-        .tarjeta p {
-            font-size: 14px;
-        }
-
-        .objetivo {
-            background: #fff7e8;
-            border-left-color: #edc477;
-        }
-
-        .objetivo h4 {
-            color: #b18743;
-            font-size: 20px;
-            margin-bottom: 12px;
+            font-size: 17px;
+            line-height: 1.7;
         }
 
         footer {
-            background: #8586c5;
-            text-align: center;
-            padding: 22px;
-            color: white;
-            line-height: 1.8;
-        }
-
-        @media (max-width: 600px) {
-            h1 {
-                font-size: 34px;
-            }
-
-            .aprendizajes {
-                grid-template-columns: 1fr;
-            }
-
-            main {
-                padding: 20px;
-            }
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 14px;
         }
     </style>
 </head>
@@ -174,120 +59,30 @@
 
     <div class="contenedor">
 
-        <header>
+        <h1>Mi primera página web</h1>
 
-            <div class="etiqueta">
-                PROYECTO ACADÉMICO | SEMANA 2
-            </div>
+        <h2>Aprendiendo a crear páginas web con HTML y Visual Studio Code</h2>
 
-            <h1>Desarrollo Web</h1>
+        <h3>Desarrollado por Rosario Elizabeth Chamba Chamba</h3>
 
-            <h2>
-                Creación de mi primera página web
-                utilizando HTML y Visual Studio Code.
-            </h2>
+        <p>
+            Bienvenidos a mi primera página web. Este proyecto representa
+            el inicio de mi aprendizaje en el desarrollo de aplicaciones
+            web mediante el lenguaje HTML.
+        </p>
 
-        </header>
-
-        <main>
-
-            <section class="seccion">
-
-                <h3>¡Bienvenidos a mi página web!</h3>
-
-                <p>
-                    Este proyecto representa el inicio de mi
-                    aprendizaje en el desarrollo de aplicaciones
-                    web. Mediante esta actividad conoceré la
-                    estructura básica del lenguaje HTML y
-                    aprenderé a crear mi primera página web
-                    utilizando Visual Studio Code.
-                </p>
-
-            </section>
-
-            <section class="seccion datos">
-
-                <h3>Datos del estudiante</h3>
-
-                <p>
-                    <strong>Nombre:</strong>
-                    ROSARIO ELIZABETH CHAMBA CHAMBA.                </p>
-
-                <p>
-                    <strong>Asignatura:</strong>
-                    Desarrollo de Aplicaciones Web.
-                </p>
-
-                <p>
-                    <strong>Actividad:</strong>
-                    Instalación, configuración y primera página web.
-                </p>
-
-                <p>
-                    <strong>Semana:</strong> 2
-                </p>
-
-            </section>
-
-            <h3>Mis primeros aprendizajes</h3>
-
-            <div class="aprendizajes">
-
-                <div class="tarjeta">
-                    <div class="icono"> </div>
-                    <h4>HTML</h4>
-                    <p>
-                        Aprender a estructurar
-                        el contenido de una página web.
-                    </p>
-                </div>
-
-                <div class="tarjeta">
-                    <div class="icono"> </div>
-                    <h4>Diseño</h4>
-                    <p>
-                        Organizar los elementos
-                        y mejorar su presentación.
-                    </p>
-                </div>
-
-                <div class="tarjeta">
-                    <div class="icono"> </div>
-                    <h4>GitHub</h4>
-                    <p>
-                        Publicar y compartir
-                        el código de mi proyecto.
-                    </p>
-                </div>
-
-            </div>
-
-            <section class="seccion objetivo">
-
-                <h4>Objetivo del proyecto</h4>
-
-                <p>
-                    Crear una página web mediante HTML,
-                    utilizando Visual Studio Code, visualizar
-                    su contenido en un navegador y publicar
-                    el archivo index.html en un repositorio
-                    de GitHub.
-                </p>
-
-            </section>
-
-        </main>
+        <p>
+            A través de esta actividad estoy aprendiendo a utilizar
+            etiquetas HTML para organizar títulos y contenidos,
+            así como a visualizar una página web en el navegador.
+        </p>
 
         <footer>
-            Desarrollo de Aplicaciones Web
-            <br>
-            Semana 2 - Mi primera página web
-            <br>
-            Proyecto académico
+            Desarrollo de Aplicaciones Web | Semana 2
         </footer>
 
     </div>
 
 </body>
 </html>
+
