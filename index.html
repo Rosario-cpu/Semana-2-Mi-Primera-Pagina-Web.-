@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desarrollo Web - Semana 2</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dce8ff, #f1dcff, #d9f7ed);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #46536b;
+        }
+
+        .contenedor {
+            max-width: 950px;
+            margin: auto;
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 12px 35px rgba(80, 90, 140, 0.18);
+        }
+
+        header {
+            background: linear-gradient(120deg, #7189df, #a68bdd, #78c9c1);
+            color: white;
+            text-align: center;
+            padding: 55px 25px;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: rgba(255,255,255,0.25);
+            padding: 10px 22px;
+            border-radius: 30px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 46px;
+            margin-bottom: 18px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: normal;
+            line-height: 1.7;
+            color: white;
+        }
+
+        main {
+            padding: 38px;
+        }
+
+        .presentacion {
+            text-align: center;
+            padding: 28px;
+            background: #f1efff;
+            border-radius: 18px;
+            margin-bottom: 25px;
+        }
+
+        h3 {
+            color: #7164b5;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .nombre {
+            background: #e7f8f2;
+            border-left: 6px solid #72c6ad;
+            padding: 28px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        .nombre h3 {
+            color: #398f79;
+        }
+
+        .nombre-estudiante {
+            font-size: 21px;
+            font-weight: bold;
+            color: #398f79;
+            margin-top: 12px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #5c6a80;
+        }
+
+        .subtitulo {
+            text-align: center;
+            margin: 32px 0 20px;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 17px;
+            margin-bottom: 28px;
+        }
+
+        .tarjeta {
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+        }
+
+        .tarjeta:nth-child(1) {
+            background: #eeeaff;
+        }
+
+        .tarjeta:nth-child(2) {
+            background: #fff0f5;
+        }
+
+        .tarjeta:nth-child(3) {
+            background: #e8f8f1;
+        }
+
+        .icono {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta h4 {
+            color: #7164b5;
+            margin-bottom: 10px;
+        }
+
+        .objetivo {
+            background: #fff6e6;
+            border-left: 6px solid #eac477;
+            padding: 27px;
+            border-radius: 16px;
+        }
+
+        .objetivo h3 {
+            color: #ae8544;
+        }
+
+        footer {
+            background: #8585c3;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 650px) {
+            h1 {
+                font-size: 34px;
+            }
+
+            .tarjetas {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding: 22px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+
+            <div class="etiqueta">
+                PROYECTO ACADÉMICO | SEMANA 2
+            </div>
+
+            <h1>Desarrollo Web</h1>
+
+            <h2>
+                Página web para aprender los fundamentos
+                del desarrollo web mediante HTML y el uso
+                de Visual Studio Code.
+            </h2>
+
+        </header>
+
+        <main>
+
+            <section class="presentacion">
+
+                <h3>¡Bienvenidos a mi página web!</h3>
+
+                <p>
+                    Este proyecto representa mis primeros pasos
+                    en el mundo del desarrollo web. Mediante esta
+                    actividad aprenderé a utilizar HTML para
+                    organizar textos, títulos y contenidos,
+                    creando mi primera página web.
+                </p>
+
+            </section>
+
+            <section class="nombre">
+
+                <h3>Datos del estudiante</h3>
+
+                <p><strong>Desarrollado por:</strong></p>
+
+                <h3 class="nombre-estudiante">
+                    Rosario Elizabeth Chamba Chamba
+                </h3>
+
+                <p>
+                    <strong>Asignatura:</strong>
+                    Desarrollo de Aplicaciones Web
+                </p>
+
+                <p>
+                    <strong>Actividad:</strong>
+                    Instalación, configuración y primera página web.
+                </p>
+
+                <p>
+                    <strong>Semana:</strong> 2
+                </p>
+
+            </section>
+
+            <h3 class="subtitulo">
+                Mis primeros aprendizajes
+            </h3>
+
+            <div class="tarjetas">
+
+                <div class="tarjeta">
+
+                    <div class="icono">💻</div>
+
+                    <h4>HTML</h4>
+
+                    <p>
+                        Aprender a crear y organizar
+                        el contenido de una página web.
+                    </p>
+
+                </div>
+
+                <div class="tarjeta">
+
+                    <div class="icono">🎨</div>
+
+                    <h4>Presentación web</h4>
+
+                    <p>
+                        Conocer cómo presentar
+                        información de manera ordenada.
+                    </p>
+
+                </div>
+
+                <div class="tarjeta">
+
+                    <div class="icono">🌐</div>
+
+                    <h4>GitHub</h4>
+
+                    <p>
+                        Guardar y compartir
+                        mi archivo de trabajo.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <section class="objetivo">
+
+                <h3>Objetivo del proyecto</h3>
+
+                <p>
+                    Crear una página web utilizando HTML,
+                    mediante Visual Studio Code, comprobar
+                    su visualización en un navegador y subir
+                    el archivo index.html a un repositorio
+                    de GitHub.
+                </p>
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <strong>Desarrollo de Aplicaciones Web</strong>
+
+            <br>
+
+            Semana 2 - Mi primera página web
+
+            <br>
+
+            Proyecto académico
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
